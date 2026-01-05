@@ -1,0 +1,17 @@
+<div class="container mt-4" *ngIf="movie">
+  <div class="row">
+    <div class="col-md-6">
+      <img [src]="movie.poster" alt="{{ movie.title }}" style="width:100%; max-width:450px; height:400px; object-fit:cover;" />
+    </div>
+    <div class="col-md-6">
+      <h2>{{ movie.title }}</h2>
+      <p><strong>Director:</strong> {{ movie.Director || movie.director }}</p>
+      <p><strong>Actors:</strong> {{ movie.Actors || movie.actors }}</p>
+      <p><strong>Plot:</strong> {{ movie.Plot || movie.plot }}</p>
+      <p><strong>Language:</strong> {{ movie.Language || movie.language }}</p>
+    </div>
+  </div>
+</div>
+<div *ngIf="!movie">
+  <p>Movie not found!</p>
+</div>

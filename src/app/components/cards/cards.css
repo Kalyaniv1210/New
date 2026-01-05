@@ -1,0 +1,59 @@
+/* card container adjustments */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* center cards */
+  gap: 20px; /* space between cards */
+}
+
+/* card size */
+.card {
+  width: 250px;      /* fixed width for all cards */
+  height: 420px;     /* uniform height */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+
+/* hover effect */
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* card image */
+.card img {
+  width: 100%;
+  height: 60%; /* image takes 60% of card height */
+  object-fit: cover;
+}
+
+/* card body */
+.card-body {
+  padding: 10px 15px;
+  height: 40%; /* remaining space */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* card title */
+.card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+/* card text */
+.card-text {
+  font-size: 0.85rem;
+  color: #555;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* button */
+.card .btn {
+  font-size: 0.8rem;
+  padding: 5px 10px;
+}

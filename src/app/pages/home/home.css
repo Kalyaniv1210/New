@@ -1,0 +1,17 @@
+
+
+/* Card styling */
+.home-card {
+  background: rgba(0, 0, 0, 0.6); /* semi-transparent dark overlay */
+  max-width: 700px;
+}
+.home-hero {
+  background-image: url('https://i.pinimg.com/1200x/5e/a8/9b/5ea89bca052c1a0a857a3ddc7108c631.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;       /* FULL SCREEN HEIGHT */
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  position: relative;
+}

@@ -1,0 +1,16 @@
+<div class="row mt-5">
+  @for (i of prodCards; track $index) {
+    <div class="card col-md-4 mb-4">
+      <img src="{{i.poster}}" class="card-img-top" alt="{{i.title}}">
+      <div class="card-body">
+        <h5 class="card-title">{{i.title}}</h5>
+        <h6 class="card-realease">Released Date:{{i.released}}</h6>
+        <p class="card-text">{{i.description}}</p>
+        <a class="btn btn-primary" (click)="viewProductDetails(i)">
+          More Details
+        </a>
+      </div>
+    </div>
+  }
+</div>
+

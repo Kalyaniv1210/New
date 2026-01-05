@@ -1,0 +1,81 @@
+/* Center the whole form */
+.login-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Form box styling */
+form {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  width: 350px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Input fields */
+.form-control {
+  background-color: rgb(222, 229, 247)!important;   /* light blue input */
+  border: 1px solid #a7c8e9;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 16px;
+  color: #000;
+}
+
+/* Placeholder styling */
+.form-control::placeholder {
+  color: white;
+  opacity: 1;
+  text-align: center;
+}
+
+/* Labels */
+.form-label {
+  font-weight: 600;
+  color: #072a50;
+}
+
+/* Buttons */
+.btn-primary {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  background-color: #072a50;
+}
+
+.btn-primary:hover {
+  background-color: #094078;
+}
+
+/* Login footer links */
+.text-center a {
+  color: #072a50;
+  text-decoration: none;
+}
+
+.text-center a:hover {
+  text-decoration: underline;
+}
+
+/* Social buttons */
+.btn-floating i {
+  font-size: 20px;
+}
+.login-wrapper {
+  width: 100%;
+  height: 100vh; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.aaa {
+  width: 100%;
+  max-width: 400px;
+}
